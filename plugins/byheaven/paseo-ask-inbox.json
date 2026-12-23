@@ -3,7 +3,7 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/byheaven/paseo-plugins.git",
-    "commit": "215f392b7241a5ee979973cfc7d615b2f878d384",
+    "commit": "2e4099febd9cdea0a5fca87dcebf07c4534b1f05",
     "pluginPath": "plugins/paseo-ask-inbox"
   }
 }
