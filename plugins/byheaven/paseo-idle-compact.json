@@ -1,0 +1,9 @@
+{
+  "id": "byheaven/paseo-idle-compact",
+  "artifact": {
+    "kind": "git",
+    "remote": "https://github.com/byheaven/paseo-plugins.git",
+    "commit": "98bc7d22d91256c0e3d420a4345ce18625bb1f2b",
+    "pluginPath": "plugins/paseo-idle-compact"
+  }
+}

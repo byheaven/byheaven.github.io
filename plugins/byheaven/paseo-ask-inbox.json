@@ -1,0 +1,9 @@
+{
+  "id": "byheaven/paseo-ask-inbox",
+  "artifact": {
+    "kind": "git",
+    "remote": "https://github.com/byheaven/paseo-plugins.git",
+    "commit": "215f392b7241a5ee979973cfc7d615b2f878d384",
+    "pluginPath": "plugins/paseo-ask-inbox"
+  }
+}

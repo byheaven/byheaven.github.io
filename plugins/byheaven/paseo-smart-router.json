@@ -1,0 +1,9 @@
+{
+  "id": "byheaven/paseo-smart-router",
+  "artifact": {
+    "kind": "git",
+    "remote": "https://github.com/byheaven/paseo-plugins.git",
+    "commit": "046e7777edccba09d0adbc9ebcf1ae73816a396c",
+    "pluginPath": "plugins/paseo-smart-router"
+  }
+}
