@@ -3,7 +3,7 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/byheaven/paseo-plugins.git",
-    "commit": "4b5bebbda9216770276c828a863da0e57934e77f",
+    "commit": "f04caa9ae24d0cd952964220ab8c5ca52bda70a5",
     "pluginPath": "plugins/paseo-idle-compact"
   }
 }
