@@ -3,7 +3,7 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/byheaven/paseo-plugins.git",
-    "commit": "4fea7dab635d45adc1d02a16ba54b3abbb0fb069",
+    "commit": "59952fa059fcff9a8da90264a7c8a6d68a070c73",
     "pluginPath": "plugins/paseo-smart-router"
   }
 }
