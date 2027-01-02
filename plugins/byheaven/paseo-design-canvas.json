@@ -3,7 +3,7 @@
   "artifact": {
     "kind": "git",
     "remote": "https://github.com/byheaven/paseo-plugins.git",
-    "commit": "f5a944bbd8a5ab5e946379e89748a4f9ad6437db",
+    "commit": "92116f67fc52c2655a3302ae4c7024c8557d1839",
     "pluginPath": "plugins/paseo-design-canvas"
   }
 }
